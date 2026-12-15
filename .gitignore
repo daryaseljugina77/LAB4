@@ -1,0 +1,18 @@
+# C++ и Go: файлы сборки
+*.o
+/main
+/go/main
+
+# Резервные и временные файлы
+*.bak
+*.swp
+*.swo
+*~
+
+# C#: файлы сборки
+/benchmark/bin/
+/benchmark/obj/
+
+# Временные файлы BenchmarkDotNet
+/benchmark/BenchmarkDotNet.Artifacts/*
+!/benchmark/BenchmarkDotNet.Artifacts/results/
